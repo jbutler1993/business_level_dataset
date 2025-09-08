@@ -2,6 +2,48 @@
 title: "bld-analysis"
 output: html_document
 date: "2025-09-03"
+params:
+  bld13_path:
+    label: Filepath for BLD 2013
+    input: text
+    value: "C:/Users/jb000299/OneDrive - Defra/Desktop/Business Level Dataset/BusinessData_2013.csv"
+  bld14_path:
+    label: Filepath for BLD 2014
+    input: text
+    value: "C:/Users/jb000299/OneDrive - Defra/Desktop/Business Level Dataset/BusinessData_2014.csv"
+  bld15_path:
+    label: Filepath for BLD 2015
+    input: text
+    value: "C:/Users/jb000299/OneDrive - Defra/Desktop/Business Level Dataset/BusinessData_2015.csv"
+  bld16_path:
+    label: Filepath for BLD 2016
+    input: text
+    value: "C:/Users/jb000299/OneDrive - Defra/Desktop/Business Level Dataset/BusinessData_2016.csv"
+  bld17_path:
+    label: Filepath for BLD 2017
+    input: text
+    value: "C:/Users/jb000299/OneDrive - Defra/Desktop/Business Level Dataset/BusinessData_2017.csv"
+  bld18_path:
+    label: Filepath for BLD 2018
+    input: text
+    value: "C:/Users/jb000299/OneDrive - Defra/Desktop/Business Level Dataset/BusinessData_2018.csv"
+  bld19_path:
+    label: Filepath for BLD 2019
+    input: text
+    value: "C:/Users/jb000299/OneDrive - Defra/Desktop/Business Level Dataset/BusinessData_2019.csv"
+  bld21_path:
+    label: Filepath for BLD 2021
+    input: text
+    value: "C:/Users/jb000299/OneDrive - Defra/Desktop/Business Level Dataset/BusinessData_2021.csv"
+  bld22_path:
+    label: Filepath for BLD 2022
+    input: text
+    value: "C:/Users/jb000299/OneDrive - Defra/Desktop/Business Level Dataset/BusinessData_2022.csv"  
+  bld23_path:
+    label: Filepath for BLD 2022
+    input: text
+    value: "C:/Users/jb000299/OneDrive - Defra/Desktop/Business Level Dataset/BusinessData_2023.csv"  
+    
 ---
 
 ```{r packages and libraries, include=FALSE}
@@ -20,26 +62,28 @@ usePackage("dplyr")
 
 ```{r dataset loading, echo=FALSE}
 
-bld13 <- read.csv("C:/Users/jb000299/OneDrive - Defra/Desktop/Business Level Dataset/BusinessData_2013.csv")
+bld13 <- read.csv(params$bld13_path)
 
-bld14 <- read.csv("C:/Users/jb000299/OneDrive - Defra/Desktop/Business Level Dataset/BusinessData_2014.csv")
+bld14 <- read.csv(params$bld14_path)
 
-bld15 <- read.csv("C:/Users/jb000299/OneDrive - Defra/Desktop/Business Level Dataset/BusinessData_2015.csv")
+bld15 <- read.csv(params$bld15_path)
 
-bld16 <- read.csv("C:/Users/jb000299/OneDrive - Defra/Desktop/Business Level Dataset/BusinessData_2016.csv")
+bld16 <- read.csv(params$bld16_path)
 
-bld17 <- read.csv("C:/Users/jb000299/OneDrive - Defra/Desktop/Business Level Dataset/BusinessData_2017.csv")
+bld17 <- read.csv(params$bld17_path)
 
-bld18 <- read.csv("C:/Users/jb000299/OneDrive - Defra/Desktop/Business Level Dataset/BusinessData_2018.csv")
+bld18 <- read.csv(params$bld18_path)
 
-bld19 <- read.csv("C:/Users/jb000299/OneDrive - Defra/Desktop/Business Level Dataset/BusinessData_2019.csv")
+bld19 <- read.csv(params$bld19_path)
 
-bld21 <- read.csv("C:/Users/jb000299/OneDrive - Defra/Desktop/Business Level Dataset/BusinessData_2021.csv")
+bld21 <- read.csv(params$bld21_path)
 
-bld22 <- read.csv("C:/Users/jb000299/OneDrive - Defra/Desktop/Business Level Dataset/BusinessData_2022.csv")
+bld22 <- read.csv(params$bld22_path)
 
-bld23 <- read.csv("C:/Users/jb000299/OneDrive - Defra/Desktop/Business Level Dataset/BusinessData_2023.csv")
+bld23 <- read.csv(params$bld23_path)
 
 ```
+
+
 
 https://www.statisticshowto.com/mann-kendall-trend-test/
